@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: friday-search
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: SEARXNG_SECRET
+        generateValue: true

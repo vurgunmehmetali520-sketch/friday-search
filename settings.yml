@@ -1,0 +1,23 @@
+# FRIDAY Search configuration
+use_default_settings: true
+
+general:
+  instance_name: "FRIDAY Search"
+  debug: false
+
+search:
+  formats:
+    - html
+    - json
+  safe_search: 1
+
+server:
+  method: "GET"
+  secret_key: "temporary-secret-replaced-at-startup"
+  limiter: true
+  public_instance: false
+  image_proxy: false
+
+outgoing:
+  request_timeout: 8.0
+  max_request_timeout: 12.0
